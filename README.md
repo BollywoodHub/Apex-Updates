@@ -14,8 +14,8 @@ Wähle anschließend **Apex Coach** aus dieser Quelle. Künftige veröffentlicht
 
 Die Kopplungsdatei enthält einen privaten Zugang. Übertrage sie separat auf dein iPhone und gib sie niemals weiter.
 
-## Version 1.0.1
+## Version 1.0.2
 
-Apex Coach 1.0.1 zeigt den Trainingsfortschritt, 25 Mechaniken und die 3D-Simulation. Die App zeigt jetzt ihre Version an und verwendet eine neutrale Bezeichnung für das Flugprofil. Der Pod kann nach dem Speichern über die App gestoppt werden.
+Korrigiert einen fehlerhaften Verweis auf eine iOS-Systembibliothek, der Apex direkt beim Öffnen beenden konnte. Die SSH-Verbindung wird erst nach der Kopplung vorbereitet.
 
-[IPA herunterladen](https://raw.githubusercontent.com/BollywoodHub/Apex-Updates/main/Apex-1.0.1.ipa) · [SHA-256 prüfen](https://raw.githubusercontent.com/BollywoodHub/Apex-Updates/main/Apex-1.0.1.ipa.sha256) · [SideStore-Dokumentation](https://docs.sidestore.io/docs/advanced/app-sources)
+[IPA herunterladen](https://raw.githubusercontent.com/BollywoodHub/Apex-Updates/main/Apex-1.0.2.ipa) · [SHA-256 prüfen](https://raw.githubusercontent.com/BollywoodHub/Apex-Updates/main/Apex-1.0.2.ipa.sha256) · [SideStore-Dokumentation](https://docs.sidestore.io/docs/advanced/app-sources)
