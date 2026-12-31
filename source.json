@@ -1,0 +1,39 @@
+{
+  "name": "Apex Coach",
+  "identifier": "de.apexcoach.training.source",
+  "sourceURL": "https://raw.githubusercontent.com/BollywoodHub/Apex-Updates/main/source.json",
+  "iconURL": "https://raw.githubusercontent.com/BollywoodHub/Apex-Updates/main/Apex-1.0.1.png",
+  "tintColor": "C0FA62",
+  "apps": [
+    {
+      "name": "Apex Coach",
+      "bundleIdentifier": "de.apexcoach.training",
+      "developerName": "BollywoodHub",
+      "iconURL": "https://raw.githubusercontent.com/BollywoodHub/Apex-Updates/main/Apex-1.0.1.png",
+      "tintColor": "C0FA62",
+      "localizedDescription": "Behalte das Apex-Training im Blick. Verfolge die Technikprüfungen, sieh dir die letzten Versuche in 3D an und stoppe den zugehörigen Runpod-Pod nach dem Speichern. Erfordert eine persönliche Kopplungsdatei für einen eingerichteten Apex-Server.",
+      "versions": [
+        {
+          "version": "1.0.1",
+          "date": "2026-12-31",
+          "localizedDescription": "Apex Coach 1.0.1 zeigt den Trainingsfortschritt, 25 Mechaniken und die 3D-Simulation. Die App zeigt jetzt ihre Version an und verwendet eine neutrale Bezeichnung für das Flugprofil. Der Pod kann nach dem Speichern über die App gestoppt werden.",
+          "downloadURL": "https://raw.githubusercontent.com/BollywoodHub/Apex-Updates/main/Apex-1.0.1.ipa",
+          "size": 2226749,
+          "minOSVersion": "16.0"
+        }
+      ],
+      "appPermissions": {
+        "entitlements": [],
+        "privacy": {
+          "NSLocalNetworkUsageDescription": "Apex verbindet sich ausschließlich mit deinem eingerichteten Trainingsserver."
+        }
+      },
+      "version": "1.0.1",
+      "versionDate": "2026-12-31",
+      "versionDescription": "Apex Coach 1.0.1 zeigt den Trainingsfortschritt, 25 Mechaniken und die 3D-Simulation. Die App zeigt jetzt ihre Version an und verwendet eine neutrale Bezeichnung für das Flugprofil. Der Pod kann nach dem Speichern über die App gestoppt werden.",
+      "downloadURL": "https://raw.githubusercontent.com/BollywoodHub/Apex-Updates/main/Apex-1.0.1.ipa",
+      "size": 2226749
+    }
+  ],
+  "news": []
+}
