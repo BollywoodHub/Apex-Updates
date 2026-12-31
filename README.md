@@ -14,8 +14,8 @@ Wähle anschließend **Apex Coach** aus dieser Quelle. Künftige veröffentlicht
 
 Die Kopplungsdatei enthält einen privaten Zugang. Übertrage sie separat auf dein iPhone und gib sie niemals weiter.
 
-## Version 1.0.2
+## Version 1.0.3
 
-Korrigiert einen fehlerhaften Verweis auf eine iOS-Systembibliothek, der Apex direkt beim Öffnen beenden konnte. Die SSH-Verbindung wird erst nach der Kopplung vorbereitet.
+Unter „Mechaniken“ öffnet jede der 25 Mechaniken ein eigenes Fenster. Sieh die letzten 100 Versuche, Bonustore, Übungen und Voraussetzungen. Der Trainingsstand zeigt den Fokus und das Stoppziel getrennt.
 
-[IPA herunterladen](https://raw.githubusercontent.com/BollywoodHub/Apex-Updates/main/Apex-1.0.2.ipa) · [SHA-256 prüfen](https://raw.githubusercontent.com/BollywoodHub/Apex-Updates/main/Apex-1.0.2.ipa.sha256) · [SideStore-Dokumentation](https://docs.sidestore.io/docs/advanced/app-sources)
+[IPA herunterladen](https://raw.githubusercontent.com/BollywoodHub/Apex-Updates/main/Apex-1.0.3.ipa) · [SHA-256 prüfen](https://raw.githubusercontent.com/BollywoodHub/Apex-Updates/main/Apex-1.0.3.ipa.sha256) · [SideStore-Dokumentation](https://docs.sidestore.io/docs/advanced/app-sources)

@@ -2,17 +2,25 @@
   "name": "Apex Coach",
   "identifier": "de.apexcoach.training.source",
   "sourceURL": "https://raw.githubusercontent.com/BollywoodHub/Apex-Updates/main/source.json",
-  "iconURL": "https://raw.githubusercontent.com/BollywoodHub/Apex-Updates/main/Apex-1.0.2.png",
+  "iconURL": "https://raw.githubusercontent.com/BollywoodHub/Apex-Updates/main/Apex-1.0.3.png",
   "tintColor": "C0FA62",
   "apps": [
     {
       "name": "Apex Coach",
       "bundleIdentifier": "de.apexcoach.training",
       "developerName": "BollywoodHub",
-      "iconURL": "https://raw.githubusercontent.com/BollywoodHub/Apex-Updates/main/Apex-1.0.2.png",
+      "iconURL": "https://raw.githubusercontent.com/BollywoodHub/Apex-Updates/main/Apex-1.0.3.png",
       "tintColor": "C0FA62",
       "localizedDescription": "Behalte das Apex-Training im Blick. Verfolge die Technikprüfungen, sieh dir die letzten Versuche in 3D an und stoppe den zugehörigen Runpod-Pod nach dem Speichern. Erfordert eine persönliche Kopplungsdatei für einen eingerichteten Apex-Server.",
       "versions": [
+        {
+          "version": "1.0.3",
+          "date": "2026-12-31",
+          "localizedDescription": "Unter „Mechaniken“ öffnet jede der 25 Mechaniken ein eigenes Fenster. Sieh die letzten 100 Versuche, Bonustore, Übungen und Voraussetzungen. Der Trainingsstand zeigt den Fokus und das Stoppziel getrennt.",
+          "downloadURL": "https://raw.githubusercontent.com/BollywoodHub/Apex-Updates/main/Apex-1.0.3.ipa",
+          "size": 2234042,
+          "minOSVersion": "16.0"
+        },
         {
           "version": "1.0.2",
           "date": "2026-12-31",
@@ -36,11 +44,11 @@
           "NSLocalNetworkUsageDescription": "Apex verbindet sich ausschließlich mit deinem eingerichteten Trainingsserver."
         }
       },
-      "version": "1.0.2",
+      "version": "1.0.3",
       "versionDate": "2026-12-31",
-      "versionDescription": "Korrigiert einen fehlerhaften Verweis auf eine iOS-Systembibliothek, der Apex direkt beim Öffnen beenden konnte. Die SSH-Verbindung wird erst nach der Kopplung vorbereitet.",
-      "downloadURL": "https://raw.githubusercontent.com/BollywoodHub/Apex-Updates/main/Apex-1.0.2.ipa",
-      "size": 2227088
+      "versionDescription": "Unter „Mechaniken“ öffnet jede der 25 Mechaniken ein eigenes Fenster. Sieh die letzten 100 Versuche, Bonustore, Übungen und Voraussetzungen. Der Trainingsstand zeigt den Fokus und das Stoppziel getrennt.",
+      "downloadURL": "https://raw.githubusercontent.com/BollywoodHub/Apex-Updates/main/Apex-1.0.3.ipa",
+      "size": 2234042
     }
   ],
   "news": []
