@@ -14,8 +14,8 @@ Wähle anschließend **Apex Coach** aus dieser Quelle. Künftige veröffentlicht
 
 Die Kopplungsdatei enthält einen privaten Zugang. Übertrage sie separat auf dein iPhone und gib sie niemals weiter.
 
-## Version 1.0.7
+## Version 1.0.8
 
-Unter Air Dribble siehst du Apex und zens rekonstruierte Eingaben in 32 Trainingssituationen. Vergleiche Stick, Air Roll und Boost und verfolge den Lernfehler. In der Simulation springen die Pfeile direkt zu den passenden Replay-Stellen. Im Tab „Pod“ kannst du deinen eingerichteten PC bei Verfügbarkeit am selben Lernstand mitarbeiten lassen. Der Schalter ist anfangs aus. Beim gemeinsamen Training pausiert das zusätzliche Imitationslernen.
+Unter Air Dribble siehst du, wie oft sich Apex und zen im Aufstieg drehen und wie häufig Apex nach einem Seitenwechsel des Torwarts die freie Seite trifft. Beim Flugstil darf Apex selbst über Boost entscheiden. Die Zusatzübung läuft auch bei gemeinsamem Training. „Nutzen im Spiel“ zeigt, was eine Mechanik bewirkt hat. Bei Dashes siehst du den geschätzten Vorsprung. Der Pod-Tab zeigt die geplante Sicherung und den spätesten Stopp in deiner Ortszeit.
 
-[IPA herunterladen](https://raw.githubusercontent.com/BollywoodHub/Apex-Updates/main/Apex-1.0.7.ipa) · [SHA-256 prüfen](https://raw.githubusercontent.com/BollywoodHub/Apex-Updates/main/Apex-1.0.7.ipa.sha256) · [SideStore-Dokumentation](https://docs.sidestore.io/docs/advanced/app-sources)
+[IPA herunterladen](https://raw.githubusercontent.com/BollywoodHub/Apex-Updates/main/Apex-1.0.8.ipa) · [SHA-256 prüfen](https://raw.githubusercontent.com/BollywoodHub/Apex-Updates/main/Apex-1.0.8.ipa.sha256) · [SideStore-Dokumentation](https://docs.sidestore.io/docs/advanced/app-sources)
