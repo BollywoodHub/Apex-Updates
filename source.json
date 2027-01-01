@@ -2,17 +2,25 @@
   "name": "Apex Coach",
   "identifier": "de.apexcoach.training.source",
   "sourceURL": "https://raw.githubusercontent.com/BollywoodHub/Apex-Updates/main/source.json",
-  "iconURL": "https://raw.githubusercontent.com/BollywoodHub/Apex-Updates/main/Apex-1.0.11.png",
+  "iconURL": "https://raw.githubusercontent.com/BollywoodHub/Apex-Updates/main/Apex-1.0.12.png",
   "tintColor": "C0FA62",
   "apps": [
     {
       "name": "Apex Coach",
       "bundleIdentifier": "de.apexcoach.training",
       "developerName": "BollywoodHub",
-      "iconURL": "https://raw.githubusercontent.com/BollywoodHub/Apex-Updates/main/Apex-1.0.11.png",
+      "iconURL": "https://raw.githubusercontent.com/BollywoodHub/Apex-Updates/main/Apex-1.0.12.png",
       "tintColor": "C0FA62",
       "localizedDescription": "Behalte das Apex-Training im Blick. Verfolge die Technikprüfungen, sieh dir die letzten Versuche in 3D an und stoppe den zugehörigen Runpod-Pod nach dem Speichern. Erfordert eine persönliche Kopplungsdatei für einen eingerichteten Apex-Server.",
       "versions": [
+        {
+          "version": "1.0.12",
+          "date": "2027-01-01",
+          "localizedDescription": "Unter Mechaniken → Air Dribble siehst du die Ergebnisse für Wand und Boden getrennt, vom Aufbau bis zum gefährlichen Abschluss. Vergleiche feste und zufällige Starts sowie die letzten 100 mit bis zu 1.000 Prüfversuchen. Die Bodenübungen zeigen Annahme, Aufsprung und Start vom Autodach im Detail. In der Simulation erkennst du die Startart.",
+          "downloadURL": "https://raw.githubusercontent.com/BollywoodHub/Apex-Updates/main/Apex-1.0.12.ipa",
+          "size": 2252489,
+          "minOSVersion": "16.0"
+        },
         {
           "version": "1.0.11",
           "date": "2027-01-01",
@@ -108,11 +116,11 @@
           "NSLocalNetworkUsageDescription": "Apex verbindet sich mit deinem gekoppelten Trainingsserver und deinem PC im privaten Tailscale-Netz."
         }
       },
-      "version": "1.0.11",
+      "version": "1.0.12",
       "versionDate": "2027-01-01",
-      "versionDescription": "Im Tab Pod wählst du Nur PC, Nur Runpod, Beide gleichzeitig oder Beide aus. Die Auswahl wird mit Apex Training auf dem PC abgeglichen. Der Tab zeigt auch das zuletzt gemessene Guthaben, die Reserve und die geschätzte Laufzeit. Für die Steuerung ohne laufenden Pod brauchst du Tailscale und die aktualisierte PC-App.",
-      "downloadURL": "https://raw.githubusercontent.com/BollywoodHub/Apex-Updates/main/Apex-1.0.11.ipa",
-      "size": 2250727
+      "versionDescription": "Unter Mechaniken → Air Dribble siehst du die Ergebnisse für Wand und Boden getrennt, vom Aufbau bis zum gefährlichen Abschluss. Vergleiche feste und zufällige Starts sowie die letzten 100 mit bis zu 1.000 Prüfversuchen. Die Bodenübungen zeigen Annahme, Aufsprung und Start vom Autodach im Detail. In der Simulation erkennst du die Startart.",
+      "downloadURL": "https://raw.githubusercontent.com/BollywoodHub/Apex-Updates/main/Apex-1.0.12.ipa",
+      "size": 2252489
     }
   ],
   "news": []

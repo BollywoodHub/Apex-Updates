@@ -14,8 +14,8 @@ Wähle anschließend **Apex Coach** aus dieser Quelle. Künftige veröffentlicht
 
 Die Kopplungsdatei enthält einen privaten Zugang. Übertrage sie separat auf dein iPhone und gib sie niemals weiter.
 
-## Version 1.0.11
+## Version 1.0.12
 
-Im Tab Pod wählst du Nur PC, Nur Runpod, Beide gleichzeitig oder Beide aus. Die Auswahl wird mit Apex Training auf dem PC abgeglichen. Der Tab zeigt auch das zuletzt gemessene Guthaben, die Reserve und die geschätzte Laufzeit. Für die Steuerung ohne laufenden Pod brauchst du Tailscale und die aktualisierte PC-App.
+Unter Mechaniken → Air Dribble siehst du die Ergebnisse für Wand und Boden getrennt, vom Aufbau bis zum gefährlichen Abschluss. Vergleiche feste und zufällige Starts sowie die letzten 100 mit bis zu 1.000 Prüfversuchen. Die Bodenübungen zeigen Annahme, Aufsprung und Start vom Autodach im Detail. In der Simulation erkennst du die Startart.
 
-[IPA herunterladen](https://raw.githubusercontent.com/BollywoodHub/Apex-Updates/main/Apex-1.0.11.ipa) · [SHA-256 prüfen](https://raw.githubusercontent.com/BollywoodHub/Apex-Updates/main/Apex-1.0.11.ipa.sha256) · [SideStore-Dokumentation](https://docs.sidestore.io/docs/advanced/app-sources)
+[IPA herunterladen](https://raw.githubusercontent.com/BollywoodHub/Apex-Updates/main/Apex-1.0.12.ipa) · [SHA-256 prüfen](https://raw.githubusercontent.com/BollywoodHub/Apex-Updates/main/Apex-1.0.12.ipa.sha256) · [SideStore-Dokumentation](https://docs.sidestore.io/docs/advanced/app-sources)
