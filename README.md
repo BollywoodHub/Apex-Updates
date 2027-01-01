@@ -14,8 +14,8 @@ Wähle anschließend **Apex Coach** aus dieser Quelle. Künftige veröffentlicht
 
 Die Kopplungsdatei enthält einen privaten Zugang. Übertrage sie separat auf dein iPhone und gib sie niemals weiter.
 
-## Version 1.0.15
+## Version 1.0.16
 
-In der Live-Simulation gibt es jetzt vollständige 5-Minuten-Matches gegen Galactus V2, Ripple und Nexto mit Spieluhr, Spielstand und Verlängerung. Springe zu Anstößen und Toren. Die Startseite zeigt zuerst die aktuelle Mechanik. Die neue Suche, aufklappbare Prüfdetails und die vereinfachte Pod-Ansicht machen die App übersichtlicher.
+Die Arena hat neuen Rasen, beleuchtete Tore und einen detaillierteren Ball. Unter Fahrzeuge wählst du die Autos für Apex und den Gegner getrennt. Mit zwei Fingern kannst du zoomen. Unter Pod zeigt Kosten im Detail eine abgerechnete Stunde und die Hochrechnung für 24 Stunden.
 
-[IPA herunterladen](https://raw.githubusercontent.com/BollywoodHub/Apex-Updates/main/Apex-1.0.15.ipa) · [SHA-256 prüfen](https://raw.githubusercontent.com/BollywoodHub/Apex-Updates/main/Apex-1.0.15.ipa.sha256) · [SideStore-Dokumentation](https://docs.sidestore.io/docs/advanced/app-sources)
+[IPA herunterladen](https://raw.githubusercontent.com/BollywoodHub/Apex-Updates/main/Apex-1.0.16.ipa) · [SHA-256 prüfen](https://raw.githubusercontent.com/BollywoodHub/Apex-Updates/main/Apex-1.0.16.ipa.sha256) · [SideStore-Dokumentation](https://docs.sidestore.io/docs/advanced/app-sources)
