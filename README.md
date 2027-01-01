@@ -14,8 +14,8 @@ Wähle anschließend **Apex Coach** aus dieser Quelle. Künftige veröffentlicht
 
 Die Kopplungsdatei enthält einen privaten Zugang. Übertrage sie separat auf dein iPhone und gib sie niemals weiter.
 
-## Version 1.0.14
+## Version 1.0.15
 
-Tippe unter „Stand → Sieg“ auf Galactus, Ripple oder Nexto. Du siehst eine komplette Szene mit dem letzten Sieg-Lernstand bis zum Tor, Gegentor oder Zeitlimit. In der Simulation kannst du den Gegner wechseln und neue Szenen starten. Einzeltests ändern weder Training noch Bilanz. Die getrennten Ansichten für Freestyle und Sieg sind enthalten.
+In der Live-Simulation gibt es jetzt vollständige 5-Minuten-Matches gegen Galactus V2, Ripple und Nexto mit Spieluhr, Spielstand und Verlängerung. Springe zu Anstößen und Toren. Die Startseite zeigt zuerst die aktuelle Mechanik. Die neue Suche, aufklappbare Prüfdetails und die vereinfachte Pod-Ansicht machen die App übersichtlicher.
 
-[IPA herunterladen](https://raw.githubusercontent.com/BollywoodHub/Apex-Updates/main/Apex-1.0.14.ipa) · [SHA-256 prüfen](https://raw.githubusercontent.com/BollywoodHub/Apex-Updates/main/Apex-1.0.14.ipa.sha256) · [SideStore-Dokumentation](https://docs.sidestore.io/docs/advanced/app-sources)
+[IPA herunterladen](https://raw.githubusercontent.com/BollywoodHub/Apex-Updates/main/Apex-1.0.15.ipa) · [SHA-256 prüfen](https://raw.githubusercontent.com/BollywoodHub/Apex-Updates/main/Apex-1.0.15.ipa.sha256) · [SideStore-Dokumentation](https://docs.sidestore.io/docs/advanced/app-sources)
