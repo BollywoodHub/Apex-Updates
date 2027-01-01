@@ -14,8 +14,8 @@ Wähle anschließend **Apex Coach** aus dieser Quelle. Künftige veröffentlicht
 
 Die Kopplungsdatei enthält einen privaten Zugang. Übertrage sie separat auf dein iPhone und gib sie niemals weiter.
 
-## Version 1.0.16
+## Version 1.0.17
 
-Die Arena hat neuen Rasen, beleuchtete Tore und einen detaillierteren Ball. Unter Fahrzeuge wählst du die Autos für Apex und den Gegner getrennt. Mit zwei Fingern kannst du zoomen. Unter Pod zeigt Kosten im Detail eine abgerechnete Stunde und die Hochrechnung für 24 Stunden.
+Fast Aerial zeigt die Zeit vom Bodenabsprung bis zum hohen Ball und den Bonus unter 1,10 Sekunden. In den Mechaniken und der Live-Simulation siehst du genauer, woran ein Versuch gescheitert ist. Die aktuellen Prüfungen trennen Anlauf, Bewegung und Wirkung.
 
-[IPA herunterladen](https://raw.githubusercontent.com/BollywoodHub/Apex-Updates/main/Apex-1.0.16.ipa) · [SHA-256 prüfen](https://raw.githubusercontent.com/BollywoodHub/Apex-Updates/main/Apex-1.0.16.ipa.sha256) · [SideStore-Dokumentation](https://docs.sidestore.io/docs/advanced/app-sources)
+[IPA herunterladen](https://raw.githubusercontent.com/BollywoodHub/Apex-Updates/main/Apex-1.0.17.ipa) · [SHA-256 prüfen](https://raw.githubusercontent.com/BollywoodHub/Apex-Updates/main/Apex-1.0.17.ipa.sha256) · [SideStore-Dokumentation](https://docs.sidestore.io/docs/advanced/app-sources)
