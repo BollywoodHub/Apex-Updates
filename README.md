@@ -14,8 +14,8 @@ Wähle anschließend **Apex Coach** aus dieser Quelle. Künftige veröffentlicht
 
 Die Kopplungsdatei enthält einen privaten Zugang. Übertrage sie separat auf dein iPhone und gib sie niemals weiter.
 
-## Version 1.0.12
+## Version 1.0.13
 
-Unter Mechaniken → Air Dribble siehst du die Ergebnisse für Wand und Boden getrennt, vom Aufbau bis zum gefährlichen Abschluss. Vergleiche feste und zufällige Starts sowie die letzten 100 mit bis zu 1.000 Prüfversuchen. Die Bodenübungen zeigen Annahme, Aufsprung und Start vom Autodach im Detail. In der Simulation erkennst du die Startart.
+Unter „Stand“ kannst du zwischen Freestyle und Sieg wechseln. Sieg zeigt die neu gelernten Schritte sowie Tore, Gegentore und Szenen ohne Tor gegen Galactus, Ripple und Nexto. Der Balken für Zusatztraining zeigt die gemessenen Anteile von Mechaniken, eigenen Matchszenen und Bot-Duellen. Die Freestyle-Prüfungen bleiben getrennt.
 
-[IPA herunterladen](https://raw.githubusercontent.com/BollywoodHub/Apex-Updates/main/Apex-1.0.12.ipa) · [SHA-256 prüfen](https://raw.githubusercontent.com/BollywoodHub/Apex-Updates/main/Apex-1.0.12.ipa.sha256) · [SideStore-Dokumentation](https://docs.sidestore.io/docs/advanced/app-sources)
+[IPA herunterladen](https://raw.githubusercontent.com/BollywoodHub/Apex-Updates/main/Apex-1.0.13.ipa) · [SHA-256 prüfen](https://raw.githubusercontent.com/BollywoodHub/Apex-Updates/main/Apex-1.0.13.ipa.sha256) · [SideStore-Dokumentation](https://docs.sidestore.io/docs/advanced/app-sources)
