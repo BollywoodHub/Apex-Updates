@@ -14,8 +14,8 @@ Wähle anschließend **Apex Coach** aus dieser Quelle. Künftige veröffentlicht
 
 Die Kopplungsdatei enthält einen privaten Zugang. Übertrage sie separat auf dein iPhone und gib sie niemals weiter.
 
-## Version 1.0.13
+## Version 1.0.14
 
-Unter „Stand“ kannst du zwischen Freestyle und Sieg wechseln. Sieg zeigt die neu gelernten Schritte sowie Tore, Gegentore und Szenen ohne Tor gegen Galactus, Ripple und Nexto. Der Balken für Zusatztraining zeigt die gemessenen Anteile von Mechaniken, eigenen Matchszenen und Bot-Duellen. Die Freestyle-Prüfungen bleiben getrennt.
+Tippe unter „Stand → Sieg“ auf Galactus, Ripple oder Nexto. Du siehst eine komplette Szene mit dem letzten Sieg-Lernstand bis zum Tor, Gegentor oder Zeitlimit. In der Simulation kannst du den Gegner wechseln und neue Szenen starten. Einzeltests ändern weder Training noch Bilanz. Die getrennten Ansichten für Freestyle und Sieg sind enthalten.
 
-[IPA herunterladen](https://raw.githubusercontent.com/BollywoodHub/Apex-Updates/main/Apex-1.0.13.ipa) · [SHA-256 prüfen](https://raw.githubusercontent.com/BollywoodHub/Apex-Updates/main/Apex-1.0.13.ipa.sha256) · [SideStore-Dokumentation](https://docs.sidestore.io/docs/advanced/app-sources)
+[IPA herunterladen](https://raw.githubusercontent.com/BollywoodHub/Apex-Updates/main/Apex-1.0.14.ipa) · [SHA-256 prüfen](https://raw.githubusercontent.com/BollywoodHub/Apex-Updates/main/Apex-1.0.14.ipa.sha256) · [SideStore-Dokumentation](https://docs.sidestore.io/docs/advanced/app-sources)
