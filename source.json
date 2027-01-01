@@ -2,17 +2,25 @@
   "name": "Apex Coach",
   "identifier": "de.apexcoach.training.source",
   "sourceURL": "https://raw.githubusercontent.com/BollywoodHub/Apex-Updates/main/source.json",
-  "iconURL": "https://raw.githubusercontent.com/BollywoodHub/Apex-Updates/main/Apex-1.0.9.png",
+  "iconURL": "https://raw.githubusercontent.com/BollywoodHub/Apex-Updates/main/Apex-1.0.10.png",
   "tintColor": "C0FA62",
   "apps": [
     {
       "name": "Apex Coach",
       "bundleIdentifier": "de.apexcoach.training",
       "developerName": "BollywoodHub",
-      "iconURL": "https://raw.githubusercontent.com/BollywoodHub/Apex-Updates/main/Apex-1.0.9.png",
+      "iconURL": "https://raw.githubusercontent.com/BollywoodHub/Apex-Updates/main/Apex-1.0.10.png",
       "tintColor": "C0FA62",
       "localizedDescription": "Behalte das Apex-Training im Blick. Verfolge die Technikprüfungen, sieh dir die letzten Versuche in 3D an und stoppe den zugehörigen Runpod-Pod nach dem Speichern. Erfordert eine persönliche Kopplungsdatei für einen eingerichteten Apex-Server.",
       "versions": [
+        {
+          "version": "1.0.10",
+          "date": "2027-01-01",
+          "localizedDescription": "„Nur Übung“ zeigt, welche Mechaniken Apex bei einer Quote von 90 bis 94 nach einer Freigabe weiterübt. Die App trennt Zusatzübungen von Prüfversuchen und zeigt, wann beides wieder pausiert. Das Stoppziel bleibt bei 95 von 100 normalen Flip Resets.",
+          "downloadURL": "https://raw.githubusercontent.com/BollywoodHub/Apex-Updates/main/Apex-1.0.10.ipa",
+          "size": 2249256,
+          "minOSVersion": "16.0"
+        },
         {
           "version": "1.0.9",
           "date": "2027-01-01",
@@ -92,11 +100,11 @@
           "NSLocalNetworkUsageDescription": "Apex verbindet sich ausschließlich mit deinem eingerichteten Trainingsserver."
         }
       },
-      "version": "1.0.9",
+      "version": "1.0.10",
       "versionDate": "2027-01-01",
-      "versionDescription": "Die App zeigt die letzte Prüfung und das nächste Trainingsziel getrennt an. Wenn ein Air Dribble mit 95 von 100 die Flip Resets freischaltet, siehst du die geplante Runde sofort. Bei einer erneuten Pause bleiben die gerade geprüften Versuche in der letzten Runde sichtbar.",
-      "downloadURL": "https://raw.githubusercontent.com/BollywoodHub/Apex-Updates/main/Apex-1.0.9.ipa",
-      "size": 2248757
+      "versionDescription": "„Nur Übung“ zeigt, welche Mechaniken Apex bei einer Quote von 90 bis 94 nach einer Freigabe weiterübt. Die App trennt Zusatzübungen von Prüfversuchen und zeigt, wann beides wieder pausiert. Das Stoppziel bleibt bei 95 von 100 normalen Flip Resets.",
+      "downloadURL": "https://raw.githubusercontent.com/BollywoodHub/Apex-Updates/main/Apex-1.0.10.ipa",
+      "size": 2249256
     }
   ],
   "news": []
