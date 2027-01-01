@@ -2,17 +2,25 @@
   "name": "Apex Coach",
   "identifier": "de.apexcoach.training.source",
   "sourceURL": "https://raw.githubusercontent.com/BollywoodHub/Apex-Updates/main/source.json",
-  "iconURL": "https://raw.githubusercontent.com/BollywoodHub/Apex-Updates/main/Apex-1.0.8.png",
+  "iconURL": "https://raw.githubusercontent.com/BollywoodHub/Apex-Updates/main/Apex-1.0.9.png",
   "tintColor": "C0FA62",
   "apps": [
     {
       "name": "Apex Coach",
       "bundleIdentifier": "de.apexcoach.training",
       "developerName": "BollywoodHub",
-      "iconURL": "https://raw.githubusercontent.com/BollywoodHub/Apex-Updates/main/Apex-1.0.8.png",
+      "iconURL": "https://raw.githubusercontent.com/BollywoodHub/Apex-Updates/main/Apex-1.0.9.png",
       "tintColor": "C0FA62",
       "localizedDescription": "Behalte das Apex-Training im Blick. Verfolge die Technikprüfungen, sieh dir die letzten Versuche in 3D an und stoppe den zugehörigen Runpod-Pod nach dem Speichern. Erfordert eine persönliche Kopplungsdatei für einen eingerichteten Apex-Server.",
       "versions": [
+        {
+          "version": "1.0.9",
+          "date": "2027-01-01",
+          "localizedDescription": "Die App zeigt die letzte Prüfung und das nächste Trainingsziel getrennt an. Wenn ein Air Dribble mit 95 von 100 die Flip Resets freischaltet, siehst du die geplante Runde sofort. Bei einer erneuten Pause bleiben die gerade geprüften Versuche in der letzten Runde sichtbar.",
+          "downloadURL": "https://raw.githubusercontent.com/BollywoodHub/Apex-Updates/main/Apex-1.0.9.ipa",
+          "size": 2248757,
+          "minOSVersion": "16.0"
+        },
         {
           "version": "1.0.8",
           "date": "2027-01-01",
@@ -84,11 +92,11 @@
           "NSLocalNetworkUsageDescription": "Apex verbindet sich ausschließlich mit deinem eingerichteten Trainingsserver."
         }
       },
-      "version": "1.0.8",
+      "version": "1.0.9",
       "versionDate": "2027-01-01",
-      "versionDescription": "Unter Air Dribble siehst du, wie oft sich Apex und zen im Aufstieg drehen und wie häufig Apex nach einem Seitenwechsel des Torwarts die freie Seite trifft. Beim Flugstil darf Apex selbst über Boost entscheiden. Die Zusatzübung läuft auch bei gemeinsamem Training. „Nutzen im Spiel“ zeigt, was eine Mechanik bewirkt hat. Bei Dashes siehst du den geschätzten Vorsprung. Der Pod-Tab zeigt die geplante Sicherung und den spätesten Stopp in deiner Ortszeit.",
-      "downloadURL": "https://raw.githubusercontent.com/BollywoodHub/Apex-Updates/main/Apex-1.0.8.ipa",
-      "size": 2248121
+      "versionDescription": "Die App zeigt die letzte Prüfung und das nächste Trainingsziel getrennt an. Wenn ein Air Dribble mit 95 von 100 die Flip Resets freischaltet, siehst du die geplante Runde sofort. Bei einer erneuten Pause bleiben die gerade geprüften Versuche in der letzten Runde sichtbar.",
+      "downloadURL": "https://raw.githubusercontent.com/BollywoodHub/Apex-Updates/main/Apex-1.0.9.ipa",
+      "size": 2248757
     }
   ],
   "news": []

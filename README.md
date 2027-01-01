@@ -14,8 +14,8 @@ Wähle anschließend **Apex Coach** aus dieser Quelle. Künftige veröffentlicht
 
 Die Kopplungsdatei enthält einen privaten Zugang. Übertrage sie separat auf dein iPhone und gib sie niemals weiter.
 
-## Version 1.0.8
+## Version 1.0.9
 
-Unter Air Dribble siehst du, wie oft sich Apex und zen im Aufstieg drehen und wie häufig Apex nach einem Seitenwechsel des Torwarts die freie Seite trifft. Beim Flugstil darf Apex selbst über Boost entscheiden. Die Zusatzübung läuft auch bei gemeinsamem Training. „Nutzen im Spiel“ zeigt, was eine Mechanik bewirkt hat. Bei Dashes siehst du den geschätzten Vorsprung. Der Pod-Tab zeigt die geplante Sicherung und den spätesten Stopp in deiner Ortszeit.
+Die App zeigt die letzte Prüfung und das nächste Trainingsziel getrennt an. Wenn ein Air Dribble mit 95 von 100 die Flip Resets freischaltet, siehst du die geplante Runde sofort. Bei einer erneuten Pause bleiben die gerade geprüften Versuche in der letzten Runde sichtbar.
 
-[IPA herunterladen](https://raw.githubusercontent.com/BollywoodHub/Apex-Updates/main/Apex-1.0.8.ipa) · [SHA-256 prüfen](https://raw.githubusercontent.com/BollywoodHub/Apex-Updates/main/Apex-1.0.8.ipa.sha256) · [SideStore-Dokumentation](https://docs.sidestore.io/docs/advanced/app-sources)
+[IPA herunterladen](https://raw.githubusercontent.com/BollywoodHub/Apex-Updates/main/Apex-1.0.9.ipa) · [SHA-256 prüfen](https://raw.githubusercontent.com/BollywoodHub/Apex-Updates/main/Apex-1.0.9.ipa.sha256) · [SideStore-Dokumentation](https://docs.sidestore.io/docs/advanced/app-sources)
