@@ -14,8 +14,8 @@ Wähle anschließend **Apex Coach** aus dieser Quelle. Künftige veröffentlicht
 
 Die Kopplungsdatei enthält einen privaten Zugang. Übertrage sie separat auf dein iPhone und gib sie niemals weiter.
 
-## Version 1.0.17
+## Version 1.0.18
 
-Fast Aerial zeigt die Zeit vom Bodenabsprung bis zum hohen Ball und den Bonus unter 1,10 Sekunden. In den Mechaniken und der Live-Simulation siehst du genauer, woran ein Versuch gescheitert ist. Die aktuellen Prüfungen trennen Anlauf, Bewegung und Wirkung.
+Air Dribbles starten in der Live-Simulation und im Einzeltest mit dem ganzen Anlauf. Du siehst, wann Apex den Ball zum ersten Mal berührt, und kannst eine Sekunde vor diesen Kontakt springen. Bleibt Apex ohne Ballkontakt, zeigt die App das an. In der Kurzansicht siehst du den gezeigten Zeitabschnitt und kannst zum vollständigen Versuch wechseln.
 
-[IPA herunterladen](https://raw.githubusercontent.com/BollywoodHub/Apex-Updates/main/Apex-1.0.17.ipa) · [SHA-256 prüfen](https://raw.githubusercontent.com/BollywoodHub/Apex-Updates/main/Apex-1.0.17.ipa.sha256) · [SideStore-Dokumentation](https://docs.sidestore.io/docs/advanced/app-sources)
+[IPA herunterladen](https://raw.githubusercontent.com/BollywoodHub/Apex-Updates/main/Apex-1.0.18.ipa) · [SHA-256 prüfen](https://raw.githubusercontent.com/BollywoodHub/Apex-Updates/main/Apex-1.0.18.ipa.sha256) · [SideStore-Dokumentation](https://docs.sidestore.io/docs/advanced/app-sources)

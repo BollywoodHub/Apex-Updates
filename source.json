@@ -2,17 +2,25 @@
   "name": "Apex Coach",
   "identifier": "de.apexcoach.training.source",
   "sourceURL": "https://raw.githubusercontent.com/BollywoodHub/Apex-Updates/main/source.json",
-  "iconURL": "https://raw.githubusercontent.com/BollywoodHub/Apex-Updates/main/Apex-1.0.17.png",
+  "iconURL": "https://raw.githubusercontent.com/BollywoodHub/Apex-Updates/main/Apex-1.0.18.png",
   "tintColor": "C0FA62",
   "apps": [
     {
       "name": "Apex Coach",
       "bundleIdentifier": "de.apexcoach.training",
       "developerName": "BollywoodHub",
-      "iconURL": "https://raw.githubusercontent.com/BollywoodHub/Apex-Updates/main/Apex-1.0.17.png",
+      "iconURL": "https://raw.githubusercontent.com/BollywoodHub/Apex-Updates/main/Apex-1.0.18.png",
       "tintColor": "C0FA62",
       "localizedDescription": "Behalte das Apex-Training im Blick. Verfolge die Technikprüfungen, sieh dir die letzten Versuche in 3D an und stoppe den zugehörigen Runpod-Pod nach dem Speichern. Erfordert eine persönliche Kopplungsdatei für einen eingerichteten Apex-Server.",
       "versions": [
+        {
+          "version": "1.0.18",
+          "date": "2027-01-02",
+          "localizedDescription": "Air Dribbles starten in der Live-Simulation und im Einzeltest mit dem ganzen Anlauf. Du siehst, wann Apex den Ball zum ersten Mal berührt, und kannst eine Sekunde vor diesen Kontakt springen. Bleibt Apex ohne Ballkontakt, zeigt die App das an. In der Kurzansicht siehst du den gezeigten Zeitabschnitt und kannst zum vollständigen Versuch wechseln.",
+          "downloadURL": "https://raw.githubusercontent.com/BollywoodHub/Apex-Updates/main/Apex-1.0.18.ipa",
+          "size": 2269213,
+          "minOSVersion": "16.0"
+        },
         {
           "version": "1.0.17",
           "date": "2027-01-01",
@@ -156,11 +164,11 @@
           "NSLocalNetworkUsageDescription": "Apex verbindet sich mit deinem gekoppelten Trainingsserver und deinem PC im privaten Tailscale-Netz."
         }
       },
-      "version": "1.0.17",
-      "versionDate": "2027-01-01",
-      "versionDescription": "Fast Aerial zeigt die Zeit vom Bodenabsprung bis zum hohen Ball und den Bonus unter 1,10 Sekunden. In den Mechaniken und der Live-Simulation siehst du genauer, woran ein Versuch gescheitert ist. Die aktuellen Prüfungen trennen Anlauf, Bewegung und Wirkung.",
-      "downloadURL": "https://raw.githubusercontent.com/BollywoodHub/Apex-Updates/main/Apex-1.0.17.ipa",
-      "size": 2267889
+      "version": "1.0.18",
+      "versionDate": "2027-01-02",
+      "versionDescription": "Air Dribbles starten in der Live-Simulation und im Einzeltest mit dem ganzen Anlauf. Du siehst, wann Apex den Ball zum ersten Mal berührt, und kannst eine Sekunde vor diesen Kontakt springen. Bleibt Apex ohne Ballkontakt, zeigt die App das an. In der Kurzansicht siehst du den gezeigten Zeitabschnitt und kannst zum vollständigen Versuch wechseln.",
+      "downloadURL": "https://raw.githubusercontent.com/BollywoodHub/Apex-Updates/main/Apex-1.0.18.ipa",
+      "size": 2269213
     }
   ],
   "news": []
