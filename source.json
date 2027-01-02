@@ -2,17 +2,25 @@
   "name": "Apex Coach",
   "identifier": "de.apexcoach.training.source",
   "sourceURL": "https://raw.githubusercontent.com/BollywoodHub/Apex-Updates/main/source.json",
-  "iconURL": "https://raw.githubusercontent.com/BollywoodHub/Apex-Updates/main/Apex-1.0.20.png",
+  "iconURL": "https://raw.githubusercontent.com/BollywoodHub/Apex-Updates/main/Apex-1.0.21.png",
   "tintColor": "C0FA62",
   "apps": [
     {
       "name": "Apex Coach",
       "bundleIdentifier": "de.apexcoach.training",
       "developerName": "BollywoodHub",
-      "iconURL": "https://raw.githubusercontent.com/BollywoodHub/Apex-Updates/main/Apex-1.0.20.png",
+      "iconURL": "https://raw.githubusercontent.com/BollywoodHub/Apex-Updates/main/Apex-1.0.21.png",
       "tintColor": "C0FA62",
       "localizedDescription": "Behalte das Apex-Training im Blick. Verfolge die Technikprüfungen, sieh dir die letzten Versuche in 3D an und stoppe den zugehörigen Runpod-Pod nach dem Speichern. Erfordert eine persönliche Kopplungsdatei für einen eingerichteten Apex-Server.",
       "versions": [
+        {
+          "version": "1.0.21",
+          "date": "2027-01-02",
+          "localizedDescription": "Bei jeder Mechanik bleiben der letzte bestandene und der letzte gescheiterte Versuch gespeichert. Bei Galactus, Ripple und Nexto kannst du den letzten Sieg und die letzte Niederlage wieder abspielen. Blaue Punkte markieren vorhandene Aufnahmen. Neu testen und Neues Match starten eine frische Simulation.",
+          "downloadURL": "https://raw.githubusercontent.com/BollywoodHub/Apex-Updates/main/Apex-1.0.21.ipa",
+          "size": 2277016,
+          "minOSVersion": "16.0"
+        },
         {
           "version": "1.0.20",
           "date": "2027-01-02",
@@ -180,11 +188,11 @@
           "NSLocalNetworkUsageDescription": "Apex verbindet sich mit deinem gekoppelten Trainingsserver und deinem PC im privaten Tailscale-Netz."
         }
       },
-      "version": "1.0.20",
+      "version": "1.0.21",
       "versionDate": "2027-01-02",
-      "versionDescription": "Wähle bei Mechaniken „Bestanden“ oder „Gescheitert“ und bei ganzen Bot-Matches „Sieg“ oder „Niederlage“ aus Sicht von Apex. Die neue Übersicht hält beide Autos und den Ball im Bild. Alle Kameras bleiben innerhalb der Arena. Die Suche prüft bis zu zehn Versuche oder drei Matches und lässt sich stoppen.",
-      "downloadURL": "https://raw.githubusercontent.com/BollywoodHub/Apex-Updates/main/Apex-1.0.20.ipa",
-      "size": 2273707
+      "versionDescription": "Bei jeder Mechanik bleiben der letzte bestandene und der letzte gescheiterte Versuch gespeichert. Bei Galactus, Ripple und Nexto kannst du den letzten Sieg und die letzte Niederlage wieder abspielen. Blaue Punkte markieren vorhandene Aufnahmen. Neu testen und Neues Match starten eine frische Simulation.",
+      "downloadURL": "https://raw.githubusercontent.com/BollywoodHub/Apex-Updates/main/Apex-1.0.21.ipa",
+      "size": 2277016
     }
   ],
   "news": []
