@@ -14,8 +14,8 @@ Wähle anschließend **Apex Coach** aus dieser Quelle. Künftige veröffentlicht
 
 Die Kopplungsdatei enthält einen privaten Zugang. Übertrage sie separat auf dein iPhone und gib sie niemals weiter.
 
-## Version 1.0.19
+## Version 1.0.20
 
-Bei Walldashes siehst du jede bestätigte Landung und das Tempo der Serie. Die App erklärt, ob Apex den Geschwindigkeitsvorteil für den nächsten Ballkontakt oder zur Absicherung genutzt hat. Blockiert ein Gegner den Anlauf zum Air Dribble und sichert Apex den Ball am Boden, zeigt die Simulation „Ball gesichert · ohne Technikwertung“. Für die Prüfung gibt es dann einen Ersatzversuch.
+Wähle bei Mechaniken „Bestanden“ oder „Gescheitert“ und bei ganzen Bot-Matches „Sieg“ oder „Niederlage“ aus Sicht von Apex. Die neue Übersicht hält beide Autos und den Ball im Bild. Alle Kameras bleiben innerhalb der Arena. Die Suche prüft bis zu zehn Versuche oder drei Matches und lässt sich stoppen.
 
-[IPA herunterladen](https://raw.githubusercontent.com/BollywoodHub/Apex-Updates/main/Apex-1.0.19.ipa) · [SHA-256 prüfen](https://raw.githubusercontent.com/BollywoodHub/Apex-Updates/main/Apex-1.0.19.ipa.sha256) · [SideStore-Dokumentation](https://docs.sidestore.io/docs/advanced/app-sources)
+[IPA herunterladen](https://raw.githubusercontent.com/BollywoodHub/Apex-Updates/main/Apex-1.0.20.ipa) · [SHA-256 prüfen](https://raw.githubusercontent.com/BollywoodHub/Apex-Updates/main/Apex-1.0.20.ipa.sha256) · [SideStore-Dokumentation](https://docs.sidestore.io/docs/advanced/app-sources)

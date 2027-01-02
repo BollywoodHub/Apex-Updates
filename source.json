@@ -2,17 +2,25 @@
   "name": "Apex Coach",
   "identifier": "de.apexcoach.training.source",
   "sourceURL": "https://raw.githubusercontent.com/BollywoodHub/Apex-Updates/main/source.json",
-  "iconURL": "https://raw.githubusercontent.com/BollywoodHub/Apex-Updates/main/Apex-1.0.19.png",
+  "iconURL": "https://raw.githubusercontent.com/BollywoodHub/Apex-Updates/main/Apex-1.0.20.png",
   "tintColor": "C0FA62",
   "apps": [
     {
       "name": "Apex Coach",
       "bundleIdentifier": "de.apexcoach.training",
       "developerName": "BollywoodHub",
-      "iconURL": "https://raw.githubusercontent.com/BollywoodHub/Apex-Updates/main/Apex-1.0.19.png",
+      "iconURL": "https://raw.githubusercontent.com/BollywoodHub/Apex-Updates/main/Apex-1.0.20.png",
       "tintColor": "C0FA62",
       "localizedDescription": "Behalte das Apex-Training im Blick. Verfolge die Technikprüfungen, sieh dir die letzten Versuche in 3D an und stoppe den zugehörigen Runpod-Pod nach dem Speichern. Erfordert eine persönliche Kopplungsdatei für einen eingerichteten Apex-Server.",
       "versions": [
+        {
+          "version": "1.0.20",
+          "date": "2027-01-02",
+          "localizedDescription": "Wähle bei Mechaniken „Bestanden“ oder „Gescheitert“ und bei ganzen Bot-Matches „Sieg“ oder „Niederlage“ aus Sicht von Apex. Die neue Übersicht hält beide Autos und den Ball im Bild. Alle Kameras bleiben innerhalb der Arena. Die Suche prüft bis zu zehn Versuche oder drei Matches und lässt sich stoppen.",
+          "downloadURL": "https://raw.githubusercontent.com/BollywoodHub/Apex-Updates/main/Apex-1.0.20.ipa",
+          "size": 2273707,
+          "minOSVersion": "16.0"
+        },
         {
           "version": "1.0.19",
           "date": "2027-01-02",
@@ -172,11 +180,11 @@
           "NSLocalNetworkUsageDescription": "Apex verbindet sich mit deinem gekoppelten Trainingsserver und deinem PC im privaten Tailscale-Netz."
         }
       },
-      "version": "1.0.19",
+      "version": "1.0.20",
       "versionDate": "2027-01-02",
-      "versionDescription": "Bei Walldashes siehst du jede bestätigte Landung und das Tempo der Serie. Die App erklärt, ob Apex den Geschwindigkeitsvorteil für den nächsten Ballkontakt oder zur Absicherung genutzt hat. Blockiert ein Gegner den Anlauf zum Air Dribble und sichert Apex den Ball am Boden, zeigt die Simulation „Ball gesichert · ohne Technikwertung“. Für die Prüfung gibt es dann einen Ersatzversuch.",
-      "downloadURL": "https://raw.githubusercontent.com/BollywoodHub/Apex-Updates/main/Apex-1.0.19.ipa",
-      "size": 2269972
+      "versionDescription": "Wähle bei Mechaniken „Bestanden“ oder „Gescheitert“ und bei ganzen Bot-Matches „Sieg“ oder „Niederlage“ aus Sicht von Apex. Die neue Übersicht hält beide Autos und den Ball im Bild. Alle Kameras bleiben innerhalb der Arena. Die Suche prüft bis zu zehn Versuche oder drei Matches und lässt sich stoppen.",
+      "downloadURL": "https://raw.githubusercontent.com/BollywoodHub/Apex-Updates/main/Apex-1.0.20.ipa",
+      "size": 2273707
     }
   ],
   "news": []
