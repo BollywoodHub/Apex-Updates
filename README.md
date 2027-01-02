@@ -14,8 +14,8 @@ Wähle anschließend **Apex Coach** aus dieser Quelle. Künftige veröffentlicht
 
 Die Kopplungsdatei enthält einen privaten Zugang. Übertrage sie separat auf dein iPhone und gib sie niemals weiter.
 
-## Version 1.0.18
+## Version 1.0.19
 
-Air Dribbles starten in der Live-Simulation und im Einzeltest mit dem ganzen Anlauf. Du siehst, wann Apex den Ball zum ersten Mal berührt, und kannst eine Sekunde vor diesen Kontakt springen. Bleibt Apex ohne Ballkontakt, zeigt die App das an. In der Kurzansicht siehst du den gezeigten Zeitabschnitt und kannst zum vollständigen Versuch wechseln.
+Bei Walldashes siehst du jede bestätigte Landung und das Tempo der Serie. Die App erklärt, ob Apex den Geschwindigkeitsvorteil für den nächsten Ballkontakt oder zur Absicherung genutzt hat. Blockiert ein Gegner den Anlauf zum Air Dribble und sichert Apex den Ball am Boden, zeigt die Simulation „Ball gesichert · ohne Technikwertung“. Für die Prüfung gibt es dann einen Ersatzversuch.
 
-[IPA herunterladen](https://raw.githubusercontent.com/BollywoodHub/Apex-Updates/main/Apex-1.0.18.ipa) · [SHA-256 prüfen](https://raw.githubusercontent.com/BollywoodHub/Apex-Updates/main/Apex-1.0.18.ipa.sha256) · [SideStore-Dokumentation](https://docs.sidestore.io/docs/advanced/app-sources)
+[IPA herunterladen](https://raw.githubusercontent.com/BollywoodHub/Apex-Updates/main/Apex-1.0.19.ipa) · [SHA-256 prüfen](https://raw.githubusercontent.com/BollywoodHub/Apex-Updates/main/Apex-1.0.19.ipa.sha256) · [SideStore-Dokumentation](https://docs.sidestore.io/docs/advanced/app-sources)

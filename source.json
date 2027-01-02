@@ -2,17 +2,25 @@
   "name": "Apex Coach",
   "identifier": "de.apexcoach.training.source",
   "sourceURL": "https://raw.githubusercontent.com/BollywoodHub/Apex-Updates/main/source.json",
-  "iconURL": "https://raw.githubusercontent.com/BollywoodHub/Apex-Updates/main/Apex-1.0.18.png",
+  "iconURL": "https://raw.githubusercontent.com/BollywoodHub/Apex-Updates/main/Apex-1.0.19.png",
   "tintColor": "C0FA62",
   "apps": [
     {
       "name": "Apex Coach",
       "bundleIdentifier": "de.apexcoach.training",
       "developerName": "BollywoodHub",
-      "iconURL": "https://raw.githubusercontent.com/BollywoodHub/Apex-Updates/main/Apex-1.0.18.png",
+      "iconURL": "https://raw.githubusercontent.com/BollywoodHub/Apex-Updates/main/Apex-1.0.19.png",
       "tintColor": "C0FA62",
       "localizedDescription": "Behalte das Apex-Training im Blick. Verfolge die Technikprüfungen, sieh dir die letzten Versuche in 3D an und stoppe den zugehörigen Runpod-Pod nach dem Speichern. Erfordert eine persönliche Kopplungsdatei für einen eingerichteten Apex-Server.",
       "versions": [
+        {
+          "version": "1.0.19",
+          "date": "2027-01-02",
+          "localizedDescription": "Bei Walldashes siehst du jede bestätigte Landung und das Tempo der Serie. Die App erklärt, ob Apex den Geschwindigkeitsvorteil für den nächsten Ballkontakt oder zur Absicherung genutzt hat. Blockiert ein Gegner den Anlauf zum Air Dribble und sichert Apex den Ball am Boden, zeigt die Simulation „Ball gesichert · ohne Technikwertung“. Für die Prüfung gibt es dann einen Ersatzversuch.",
+          "downloadURL": "https://raw.githubusercontent.com/BollywoodHub/Apex-Updates/main/Apex-1.0.19.ipa",
+          "size": 2269972,
+          "minOSVersion": "16.0"
+        },
         {
           "version": "1.0.18",
           "date": "2027-01-02",
@@ -164,11 +172,11 @@
           "NSLocalNetworkUsageDescription": "Apex verbindet sich mit deinem gekoppelten Trainingsserver und deinem PC im privaten Tailscale-Netz."
         }
       },
-      "version": "1.0.18",
+      "version": "1.0.19",
       "versionDate": "2027-01-02",
-      "versionDescription": "Air Dribbles starten in der Live-Simulation und im Einzeltest mit dem ganzen Anlauf. Du siehst, wann Apex den Ball zum ersten Mal berührt, und kannst eine Sekunde vor diesen Kontakt springen. Bleibt Apex ohne Ballkontakt, zeigt die App das an. In der Kurzansicht siehst du den gezeigten Zeitabschnitt und kannst zum vollständigen Versuch wechseln.",
-      "downloadURL": "https://raw.githubusercontent.com/BollywoodHub/Apex-Updates/main/Apex-1.0.18.ipa",
-      "size": 2269213
+      "versionDescription": "Bei Walldashes siehst du jede bestätigte Landung und das Tempo der Serie. Die App erklärt, ob Apex den Geschwindigkeitsvorteil für den nächsten Ballkontakt oder zur Absicherung genutzt hat. Blockiert ein Gegner den Anlauf zum Air Dribble und sichert Apex den Ball am Boden, zeigt die Simulation „Ball gesichert · ohne Technikwertung“. Für die Prüfung gibt es dann einen Ersatzversuch.",
+      "downloadURL": "https://raw.githubusercontent.com/BollywoodHub/Apex-Updates/main/Apex-1.0.19.ipa",
+      "size": 2269972
     }
   ],
   "news": []
